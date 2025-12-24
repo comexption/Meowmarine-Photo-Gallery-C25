@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery</title>
+    <meta name="color-scheme" content="dark light" />
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body class="bg-zinc-950 text-zinc-50 antialiased">
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="header-left">
+          <div class="brand">
+            <div class="brand-mark"></div>
+            <div class="brand-text">
+              <div class="brand-title">Gallery</div>
+              <div class="brand-subtitle">直接浏览 · 轻量检索</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <div class="search-wrap">
+            <i data-lucide="search" class="icon"></i>
+            <input id="search_input" class="search-input" placeholder="搜索标题 / 描述 / 标签…" autocomplete="off" />
+            <button id="clear_search" class="icon-btn" aria-label="清除搜索" title="清除">
+              <i data-lucide="x" class="icon"></i>
+            </button>
+          </div>
+
+          <div class="toolbar">
+            <div class="select-wrap">
+              <i data-lucide="arrow-up-down" class="icon"></i>
+              <select id="sort_select" class="select">
+                <option value="recent">最新</option>
+                <option value="title">标题</option>
+                <option value="likes">喜欢</option>
+              </select>
+            </div>
+            <button id="theme_toggle" class="ghost-btn" aria-label="切换主题" title="切换主题">
+              <i data-lucide="sun-moon" class="icon"></i>
+              <span>主题</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="filters">
+          <div class="filters-row">
+            <div class="section-title">标签</div>
+            <div id="tag_chips" class="chips"></div>
+          </div>
+          <div class="filters-row right">
+            <div id="result_meta" class="result-meta"></div>
+          </div>
+        </section>
+
+        <section class="content">
+          <div id="grid" class="grid"></div>
+          <div id="empty" class="empty hidden">
+            <div class="empty-card">
+              <div class="empty-title">没有匹配结果</div>
+              <div class="empty-subtitle">尝试更换关键词或取消标签筛选</div>
+              <button id="reset_filters" class="primary-btn">重置筛选</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <div class="footer-left">
+          <span class="muted">No preview lock · No overview charts</span>
+        </div>
+        <div class="footer-right">
+          <a class="footer-link" href="#" id="scroll_top">回到顶部</a>
+        </div>
+      </footer>
+    </div>
+
+    <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+      <div class="lightbox-backdrop" data-close="1"></div>
+      <div class="lightbox-panel" role="dialog" aria-modal="true">
+        <div class="lightbox-topbar">
+          <div class="lb-title">
+            <div id="lb_title" class="lb-title-text"></div>
+            <div id="lb_subtitle" class="lb-subtitle"></div>
+          </div>
+          <div class="lb-actions">
+            <a id="lb_open" class="icon-btn" target="_blank" rel="noreferrer" aria-label="在新标签打开" title="在新标签打开">
+              <i data-lucide="external-link" class="icon"></i>
+            </a>
+            <button id="lb_prev" class="icon-btn" aria-label="上一张" title="上一张">
+              <i data-lucide="chevron-left" class="icon"></i>
+            </button>
+            <button id="lb_next" class="icon-btn" aria-label="下一张" title="下一张">
+              <i data-lucide="chevron-right" class="icon"></i>
+            </button>
+            <button id="lb_close" class="icon-btn" aria-label="关闭" title="关闭">
+              <i data-lucide="x" class="icon"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="lightbox-body">
+          <img id="lb_img" class="lb-img" alt="" loading="eager" />
+        </div>
+
+        <div class="lightbox-bottombar">
+          <div id="lb_tags" class="lb-tags"></div>
+          <div class="lb-meta">
+            <div class="lb-meta-item">
+              <i data-lucide="heart" class="icon small"></i>
+              <span id="lb_likes"></span>
+            </div>
+            <div class="lb-meta-item">
+              <i data-lucide="calendar" class="icon small"></i>
+              <span id="lb_date"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+{
+  "images": [
+    {
+      "id": "img_001",
+      "title": "Quiet Glass",
+      "description": "Soft reflections and structured geometry.",
+      "src": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-12-12",
+      "likes": 128,
+      "tags": ["architecture", "minimal", "light"]
+    },
+    {
+      "id": "img_002",
+      "title": "Steel & Sky",
+      "description": "Lines, rhythm, and a calm gradient.",
+      "src": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-11-22",
+      "likes": 94,
+      "tags": ["architecture", "blue", "city"]
+    },
+    {
+      "id": "img_003",
+      "title": "Warm Studio",
+      "description": "A quiet interior with gentle warmth.",
+      "src": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-10-06",
+      "likes": 210,
+      "tags": ["interior", "warm", "minimal"]
+    },
+    {
+      "id": "img_004",
+      "title": "Paper Silence",
+      "description": "White space and tactile texture.",
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-09-18",
+      "likes": 76,
+      "tags": ["workspace", "minimal", "white"]
+    },
+    {
+      "id": "img_005",
+      "title": "Shadow Study",
+      "description": "A precise contrast in a single frame.",
+      "src": "https://images.unsplash.com/photo-1526481280695-3c687fd5432c?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-12-01",
+      "likes": 182,
+      "tags": ["contrast", "light", "abstract"]
+    },
+    {
+      "id": "img_006",
+      "title": "Satin Night",
+      "description": "Dark materials with subtle depth.",
+      "src": "https://images.unsplash.com/photo-1520975682071-ae4f0ff6c7dd?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-08-29",
+      "likes": 59,
+      "tags": ["dark", "material", "minimal"]
+    },
+    {
+      "id": "img_007",
+      "title": "Green Calm",
+      "description": "A single tone, a single idea.",
+      "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-07-21",
+      "likes": 143,
+      "tags": ["nature", "green", "calm"]
+    },
+    {
+      "id": "img_008",
+      "title": "Concrete Horizon",
+      "description": "Minimal massing under open air.",
+      "src": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-06-15",
+      "likes": 88,
+      "tags": ["architecture", "concrete", "minimal"]
+    },
+    {
+      "id": "img_009",
+      "title": "Soft Grid",
+      "description": "Order, softened by light.",
+      "src": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2000&q=80",
+      "date": "2025-12-18",
+      "likes": 265,
+      "tags": ["pattern", "light", "abstract"]
+    }
+  ]
+}
